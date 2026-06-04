@@ -1,0 +1,12 @@
+[
+  { "id": "acorda-mordendo",   "text": "Acorda mordendo.",                  "sort_order": 1 },
+  { "id": "late-mas-nao-morde","text": "Late, mas não morde.",              "sort_order": 2 },
+  { "id": "no-modo-cacador",   "text": "No modo caçador.",                  "sort_order": 3 },
+  { "id": "de-tocaia",         "text": "De tocaia, esperando a hora.",      "sort_order": 4 },
+  { "id": "manada-ou-nada",    "text": "Manada ou nada.",                   "sort_order": 5 },
+  { "id": "faro-afiado",       "text": "Faro afiado, presa marcada.",       "sort_order": 6 },
+  { "id": "preguica-premium",  "text": "Preguiça premium.",                 "sort_order": 7 },
+  { "id": "sangue-no-zoio",    "text": "Com sangue no zoio.",               "sort_order": 8 },
+  { "id": "bicho-solto",       "text": "Bicho solto na mata.",              "sort_order": 9 },
+  { "id": "rosnando-baixo",    "text": "Rosnando baixo, só pra avisar.",    "sort_order": 10 }
+]

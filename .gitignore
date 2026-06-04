@@ -1,0 +1,12 @@
+# Dart / dart_frog
+.dart_tool/
+.packages
+build/
+.dart_frog/
+pubspec.lock
+
+# Env
+.env
+
+# OS
+.DS_Store

@@ -1,0 +1,22 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: animais_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-animais}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-animais}
+      POSTGRES_DB: ${POSTGRES_DB:-animais}
+    ports:
+      # Host port defaults to 5544 to dodge a local/host Postgres on 5432.
+      - "${POSTGRES_PORT:-5544}:5432"
+    volumes:
+      - animais_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-animais} -d ${POSTGRES_DB:-animais}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  animais_pgdata:
